@@ -1,0 +1,12 @@
+{
+  "heading": "We have been working with some Fortune 500+ clients",
+  "logos": [
+    { "src": "/images/clients/client-1.svg", "alt": "Client 1" },
+    { "src": "/images/clients/client-2.svg", "alt": "Client 2" },
+    { "src": "/images/clients/client-3.svg", "alt": "Client 3" },
+    { "src": "/images/clients/client-4.svg", "alt": "Logo Ipsum" },
+    { "src": "/images/clients/client-5.svg", "alt": "Client 5" },
+    { "src": "/images/clients/client-6.svg", "alt": "Client 6" },
+    { "src": "/images/clients/client-7.svg", "alt": "Client 7" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "links": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Service", "href": "#service" },
+    { "label": "Feature", "href": "#feature" },
+    { "label": "Product", "href": "#product" },
+    { "label": "Testimonial", "href": "#testimonial" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "actions": [
+    { "label": "Login", "href": "/login", "variant": "ghost" },
+    { "label": "Sign up", "href": "/signup", "variant": "primary" }
+  ]
+}

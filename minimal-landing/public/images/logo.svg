@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" fill="none">
+  <g>
+    <path d="M6 8 L18 8 L12 20 Z" fill="#4CAF4F"/>
+    <path d="M4 6 L20 6 L12 22 Z" stroke="#263238" stroke-width="1.5" fill="none"/>
+    <path d="M8 4 L16 4 L12 12 Z" fill="#263238"/>
+  </g>
+  <text x="30" y="21" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#263238">Nexcent</text>
+</svg>

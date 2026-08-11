@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <!-- Background leaves -->
+  <path d="M380 120 Q420 100 430 140 Q450 180 410 200 Q380 210 370 180 Q360 140 380 120 Z" fill="#4CAF4F" opacity="0.15"/>
+  <path d="M390 130 L410 180 M400 145 L385 155 M415 160 L400 170" stroke="#4CAF4F" stroke-width="1.5" opacity="0.6"/>
+
+  <path d="M60 350 Q100 340 105 380 Q108 420 70 425 Q40 425 45 395 Q45 365 60 350 Z" fill="#4CAF4F" opacity="0.15"/>
+  <path d="M65 360 L90 415 M78 375 L60 385 M92 395 L75 405" stroke="#4CAF4F" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Padlock decoration -->
+  <g transform="translate(340,80)">
+    <rect x="0" y="20" width="55" height="45" rx="6" fill="#4CAF4F"/>
+    <path d="M12 20 L12 12 Q12 -5 27 -5 Q42 -5 42 12 L42 20" stroke="#263238" stroke-width="4" fill="none"/>
+    <circle cx="27" cy="40" r="4" fill="#263238"/>
+    <rect x="25" y="42" width="4" height="12" fill="#263238"/>
+  </g>
+
+  <!-- Phone frame -->
+  <rect x="140" y="80" width="200" height="380" rx="28" fill="#263238"/>
+  <rect x="148" y="88" width="184" height="364" rx="22" fill="#F5F7FA"/>
+
+  <!-- Speaker -->
+  <rect x="215" y="98" width="50" height="5" rx="2.5" fill="#263238"/>
+
+  <!-- Screen: signup form -->
+  <!-- Avatar circle -->
+  <circle cx="240" cy="140" r="18" fill="#4CAF4F" opacity="0.2"/>
+  <circle cx="240" cy="135" r="7" fill="#4CAF4F"/>
+  <path d="M225 150 Q240 142 255 150 L255 158 L225 158 Z" fill="#4CAF4F"/>
+
+  <!-- Form fields -->
+  <rect x="170" y="180" width="140" height="18" rx="4" fill="#fff" stroke="#ABBED1"/>
+  <rect x="176" y="187" width="60" height="4" rx="2" fill="#4CAF4F"/>
+
+  <rect x="170" y="210" width="140" height="18" rx="4" fill="#fff" stroke="#ABBED1"/>
+  <rect x="176" y="217" width="80" height="4" rx="2" fill="#4CAF4F"/>
+
+  <rect x="170" y="240" width="140" height="18" rx="4" fill="#fff" stroke="#ABBED1"/>
+  <rect x="176" y="247" width="50" height="4" rx="2" fill="#ABBED1"/>
+
+  <rect x="170" y="270" width="140" height="18" rx="4" fill="#fff" stroke="#ABBED1"/>
+  <rect x="176" y="277" width="90" height="4" rx="2" fill="#ABBED1"/>
+
+  <!-- Password dots -->
+  <g fill="#4CAF4F">
+    <circle cx="180" cy="310" r="3"/>
+    <circle cx="192" cy="310" r="3"/>
+    <circle cx="204" cy="310" r="3"/>
+    <circle cx="216" cy="310" r="3"/>
+    <circle cx="228" cy="310" r="3"/>
+    <circle cx="240" cy="310" r="3"/>
+    <circle cx="252" cy="310" r="3"/>
+    <circle cx="264" cy="310" r="3"/>
+  </g>
+
+  <!-- Sign up button -->
+  <rect x="170" y="380" width="140" height="34" rx="4" fill="#4CAF4F"/>
+  <text x="240" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#fff">SIGN UP</text>
+
+  <!-- Home indicator -->
+  <rect x="220" y="440" width="40" height="4" rx="2" fill="#263238"/>
+
+  <!-- Speech bubble with thumb -->
+  <g transform="translate(70,240)">
+    <circle r="28" fill="#4CAF4F"/>
+    <path d="M20 15 L30 30 L15 25 Z" fill="#4CAF4F"/>
+    <path d="M-8 -5 L-8 5 Q-8 10 -3 10 L5 10 Q10 10 10 5 L10 -3 L14 -7 L14 -12 Q14 -14 12 -14 L6 -14 Q4 -14 4 -12 L4 -5 L-3 -5 Q-8 -5 -8 -5 Z" fill="#fff"/>
+  </g>
+
+  <!-- Person on left -->
+  <g transform="translate(50,220)">
+    <!-- Head -->
+    <circle cx="0" cy="30" r="18" fill="#F5F7FA" stroke="#263238" stroke-width="1.5"/>
+    <!-- Hair -->
+    <path d="M-18 25 Q-20 10 0 8 Q22 8 20 28 Q18 22 15 20 Q10 12 0 12 Q-10 12 -14 20 Q-18 22 -18 25 Z" fill="#263238"/>
+    <!-- Long hair -->
+    <path d="M-18 25 Q-22 40 -18 60 L-14 60 Q-10 45 -12 30 Z" fill="#263238"/>
+    <path d="M18 25 Q22 40 18 60 L14 60 Q10 45 12 30 Z" fill="#263238"/>
+    <!-- Body -->
+    <path d="M-15 50 L15 50 L20 130 L-20 130 Z" fill="#4CAF4F"/>
+    <!-- Arm raised toward phone -->
+    <path d="M15 55 L110 130 L120 118 L25 45 Z" fill="#4CAF4F"/>
+    <!-- Hand -->
+    <circle cx="115" cy="125" r="8" fill="#F5F7FA" stroke="#263238" stroke-width="1.2"/>
+    <!-- Other arm -->
+    <path d="M-15 55 L-25 110 L-15 115 L-5 60 Z" fill="#4CAF4F"/>
+    <!-- Legs -->
+    <rect x="-18" y="130" width="16" height="90" fill="#263238"/>
+    <rect x="2" y="130" width="16" height="90" fill="#263238"/>
+    <!-- Shoes -->
+    <ellipse cx="-10" cy="225" rx="12" ry="5" fill="#4CAF4F"/>
+    <ellipse cx="10" cy="225" rx="12" ry="5" fill="#4CAF4F"/>
+  </g>
+</svg>

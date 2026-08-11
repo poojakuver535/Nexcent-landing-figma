@@ -1,0 +1,21 @@
+{
+  "title": "Manage your entire community in a single system",
+  "subtitle": "Who is Nexcent suitable for?",
+  "cards": [
+    {
+      "icon": "Users",
+      "title": "Membership Organisations",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    },
+    {
+      "icon": "Building2",
+      "title": "National Associations",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    },
+    {
+      "icon": "Boxes",
+      "title": "Clubs And Groups",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    }
+  ]
+}

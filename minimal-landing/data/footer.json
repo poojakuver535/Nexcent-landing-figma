@@ -1,0 +1,37 @@
+{
+  "logoUrl": "/images/logo-dark.svg",
+  "copyright": "Copyright © 2020 Nexcent ltd.",
+  "rights": "All rights reserved",
+  "socials": [
+    { "name": "Instagram", "href": "#", "icon": "Instagram" },
+    { "name": "Dribbble", "href": "#", "icon": "Dribbble" },
+    { "name": "Twitter", "href": "#", "icon": "Twitter" },
+    { "name": "Youtube", "href": "#", "icon": "Youtube" }
+  ],
+  "columns": [
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About us", "href": "/about" },
+        { "label": "Blog", "href": "/blog" },
+        { "label": "Contact us", "href": "/contact" },
+        { "label": "Pricing", "href": "/pricing" },
+        { "label": "Testimonials", "href": "/testimonials" }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        { "label": "Help center", "href": "/help" },
+        { "label": "Terms of service", "href": "/terms" },
+        { "label": "Legal", "href": "/legal" },
+        { "label": "Privacy policy", "href": "/privacy" },
+        { "label": "Status", "href": "/status" }
+      ]
+    }
+  ],
+  "newsletter": {
+    "title": "Stay up to date",
+    "placeholder": "Your email address"
+  }
+}

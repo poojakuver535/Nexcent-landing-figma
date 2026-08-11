@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3a4a52"/>
+      <stop offset="100%" stop-color="#1a2226"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c3a42"/>
+      <stop offset="100%" stop-color="#0f1518"/>
+    </linearGradient>
+  </defs>
+  <rect width="340" height="340" rx="12" fill="url(#g)"/>
+  <!-- Rounded tile -->
+  <rect x="70" y="70" width="200" height="200" rx="40" fill="url(#tile)" stroke="#4a5a62" stroke-width="1"/>
+  <!-- Highlight -->
+  <path d="M90 90 Q110 80 160 80 L200 80 Q220 90 220 100 L220 130 Q180 115 130 120 Q100 122 90 110 Z" fill="#ffffff" opacity="0.08"/>
+  <!-- Big T -->
+  <path d="M120 130 L220 130 L220 148 L185 148 L185 220 L155 220 L155 148 L120 148 Z" fill="#ffffff"/>
+  <!-- Reflection at bottom -->
+  <ellipse cx="170" cy="290" rx="80" ry="8" fill="#ffffff" opacity="0.05"/>
+</svg>

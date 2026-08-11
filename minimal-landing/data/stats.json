@@ -1,0 +1,11 @@
+{
+  "titleLeading": "Helping a local",
+  "titleAccent": "business reinvent itself",
+  "subtitle": "We reached here with our hard work and dedication",
+  "stats": [
+    { "icon": "Users", "value": "2,245,341", "label": "Members" },
+    { "icon": "Boxes", "value": "46,328", "label": "Clubs" },
+    { "icon": "MousePointerClick", "value": "828,867", "label": "Event Bookings" },
+    { "icon": "CreditCard", "value": "1,926,436", "label": "Payments" }
+  ]
+}

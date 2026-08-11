@@ -1,0 +1,10 @@
+{
+  "titleLeading": "Lessons and insights",
+  "titleAccent": "from 8 years",
+  "description": "Where to grow your business as a photographer: site or social media?",
+  "cta": { "label": "Register", "href": "/register", "variant": "primary" },
+  "image": {
+    "src": "/images/hero-illustration.svg",
+    "alt": "Illustration of a developer at a computer"
+  }
+}
